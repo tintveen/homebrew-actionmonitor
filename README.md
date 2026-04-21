@@ -1,13 +1,15 @@
-# homebrew-actionmonitor
+# homebrew-tap
 
-Homebrew tap for [actionMonitor](https://github.com/tintveen/actionMonitor).
+Homebrew tap for tintveen packages.
 
 ## Install
 
 ```bash
-brew tap tintveen/actionmonitor
+brew tap tintveen/tap
 brew install --cask actionmonitor
 ```
+
+This tap currently ships [actionMonitor](https://github.com/tintveen/actionMonitor).
 
 ## Update workflow
 
